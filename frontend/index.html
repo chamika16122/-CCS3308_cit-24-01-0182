@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📝 Todo Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📝 Todo Application</h1>
+            <p class="subtitle">A multi-container Docker application</p>
+        </div>
+        <div class="input-section">
+            <div class="input-group">
+                <input type="text" id="todoTitle" placeholder="Enter todo title..." class="input-field input-title">
+                <input type="text" id="todoDesc" placeholder="Enter description (optional)..." class="input-field input-desc">
+            </div>
+            <button id="addBtn" class="btn btn-add">➕ Add Todo</button>
+        </div>
+        <div class="status" id="status"><span class="spinner"></span> Loading todos...</div>
+        <ul id="todoList" class="todo-list"></ul>
+        <div class="footer">
+            <p>CCS3308 - Virtualization and Containers Assignment</p>
+            <p><small>Data persists in PostgreSQL with Docker volumes</small></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
